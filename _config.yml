@@ -17,8 +17,8 @@ root: /
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
-  trailing_index: true
-  trailing_html: true
+  trailing_index: false
+  trailing_html: false
 
 # Directory
 source_dir: source
@@ -81,15 +81,17 @@ updated_option: 'mtime'
 per_page: 10
 pagination_dir: page
 
-# Extensions
-theme: next
+# 归档页：所有文章放在一个页面，不生成按年/月拆分的子页面
+archive_generator:
+  enabled: true
+  per_page: 0
+  yearly: false
+  monthly: false
+  daily: false
+  order_by: -date
 
-# 本地搜索（配合 NexT 的 local_search）
-search:
-  path: search.xml
-  field: post
-  format: html
-  limit: 10000
+# Extensions
+theme: minimal
 
 # Deployment
 # 站点由 GitHub Actions 构建并发布，这里不需要配置 deploy

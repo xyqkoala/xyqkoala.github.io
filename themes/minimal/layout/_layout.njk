@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="{{ config.language }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="{{ page.description or config.description }}">
+  <title>{% block title %}{{ config.title }}{% endblock %}</title>
+  <link rel="icon" href="data:,">
+  <link rel="canonical" href="{{ full_url_for(page.path) }}">
+  <link rel="stylesheet" href="{{ url_for('/css/style.css') }}">
+</head>
+<body class="{% block body_class %}{% endblock %}">
+  {% include "_partials/header.njk" %}
+
+  <main class="site-main">
+    {% block content %}{% endblock %}
+  </main>
+
+  {% include "_partials/footer.njk" %}
+</body>
+</html>

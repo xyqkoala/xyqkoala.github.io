@@ -1,0 +1,15 @@
+{% extends '_layout.njk' %}
+
+{% block title %}{{ page.title }} · {{ config.title }}{% endblock %}
+{% block body_class %}page-single{% endblock %}
+
+{% block content %}
+<article class="page">
+  <header class="page-header">
+    <h1>{{ page.title }}</h1>
+  </header>
+  <div class="post-content">
+    {{ page.content | safe }}
+  </div>
+</article>
+{% endblock %}

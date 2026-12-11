@@ -1,6 +1,8 @@
 # Koala Xu的随笔
 
-Hexo + NexT（Gemini）博客源码。站点地址：<https://xyqkoala.github.io/>
+Hexo + 自定义极简主题。站点地址：<https://xyqkoala.github.io/>
+
+界面为单栏排版：只保留文章列表、文章页、归档和关于页；不加载评论、搜索、标签云或第三方脚本。主题文件位于 `themes/minimal/`，样式在 `themes/minimal/source/css/style.css`。
 
 文章全部放在 `source/_posts/`，推送 Markdown 到 `master` 分支后，GitHub Actions 会自动构建并发布到 GitHub Pages，无需在本地运行命令。
 
@@ -87,13 +89,11 @@ npm run server
 
 ```text
 _config.yml           Hexo 站点配置
-_config.next.yml      NexT 主题配置
 package.json          依赖与脚本
 scaffolds/            新建文章的模板
 source/_posts/        文章（Markdown）
-source/images/        站点图片（如头像）
-source/tags/          标签页
-source/categories/    分类页
+source/about/         关于页
+themes/minimal/       自定义单栏极简主题
 .github/workflows/    GitHub Actions 自动构建发布
 ```
 
@@ -102,7 +102,7 @@ source/categories/    分类页
 ## 部署说明
 
 - 推送到 `master` 会触发 `.github/workflows/pages.yml`。
-- 工作流使用 Hexo 8 + NexT 8.29.1，构建后通过 GitHub Pages 官方 Actions 发布。
+- 工作流使用 Hexo 8 + `themes/minimal` 自定义主题，构建后通过 GitHub Pages 官方 Actions 发布。
 - 仓库 **Settings → Pages → Build and deployment → Source** 需要设为 **GitHub Actions**。
 - 首次部署或手动重跑可以在 Actions 页面选择 `Deploy Hexo site to GitHub Pages` → `Run workflow`。
 
