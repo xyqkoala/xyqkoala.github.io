@@ -8,12 +8,17 @@
   <h1>归档</h1>
 </header>
 
+{% set posts = page.posts.toArray() %}
+{% if posts.length %}
 <section class="archive-list" aria-label="全部文章">
-  {% for post in page.posts.toArray() %}
+  {% for post in posts %}
   <article class="archive-item">
     <time>{{ date(post.date, 'YYYY-MM-DD') }}</time>
     <a href="{{ url_for(post.path) }}">{{ post.title }}</a>
   </article>
   {% endfor %}
 </section>
+{% else %}
+<p class="empty-state">还没有文章。</p>
+{% endif %}
 {% endblock %}

@@ -102,6 +102,12 @@ a:focus-visible {
   flex-direction: column;
 }
 
+.empty-state {
+  padding: 8px 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
 .post-item,
 .archive-item {
   display: grid;
