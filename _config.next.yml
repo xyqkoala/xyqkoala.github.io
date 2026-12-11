@@ -1,0 +1,62 @@
+# NexT 主题配置（覆盖主题默认值）
+# 完整配置项见：https://theme-next.js.org/docs/theme-settings/
+
+# 与原站一致的 Gemini 方案
+scheme: Gemini
+
+# 原站没有暗色模式
+darkmode: false
+
+# 顶部菜单
+menu:
+  home: / || fa fa-home
+  tags: /tags/ || fa fa-tags
+  categories: /categories/ || fa fa-th
+  archives: /archives/ || fa fa-archive
+
+menu_settings:
+  icons: true
+  badges: true
+
+# 侧边栏
+sidebar:
+  position: left
+  display: post
+  padding: 18
+  offset: 12
+
+# 头像（文件位于 source/images/avatar.gif）
+avatar:
+  url: /images/avatar.gif
+  rounded: false
+  rotated: false
+
+# 文章目录
+toc:
+  enable: true
+  number: true
+  wrap: false
+  expand_all: false
+  max_depth: 6
+
+# 页脚
+footer:
+  since: 2020
+  icon:
+    name: fa fa-heart
+    animated: false
+    color: "#ff0000"
+  powered: true
+
+# 返回顶部
+back2top:
+  enable: true
+  sidebar: false
+  scrollpercent: false
+
+# 本地搜索（需要 hexo-generator-searchdb）
+local_search:
+  enable: true
+  top_n_per_article: 5
+  unescape: false
+  preload: false
